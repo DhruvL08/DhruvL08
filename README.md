@@ -1,4 +1,4 @@
-<img src="assets/daylight.webp" width="100%" alt="Dhruv Ladani · Waterloo Biomedical Engineering · Animated pixel-art brain over a blue alpine lake">
+<img src="assets/sakura.webp" width="100%" alt="Dhruv Ladani · Waterloo Biomedical Engineering · Animated pixel-art brain over a blue alpine lake framed by cherry blossoms">
 
 I’m happiest when a question about the brain turns into something I can build. &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/dhruv-ladani-1a1238260/) · [Portfolio ↗](https://dhruvladani.com/)
 
