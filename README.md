@@ -33,3 +33,7 @@ Rotate a 3D model to find a brain region, then scroll through an MRI volume one 
 [![A rotating cortical surface and MRI slice viewer](mri.gif)](https://dhruvladani.com/cortex-demo.html)
 
 [Watch the walkthrough ↗](https://dhruvladani.com/cortex-demo.html) · [Run locally](https://github.com/DhruvL08/drubXD#cortex)
+
+---
+
+[Explore 15 Python tools ↗](https://github.com/DhruvL08/DhruvL08/tree/main/tools) · [Check a triangle mesh](https://github.com/DhruvL08/mesh-sentry) · [Audit an EEG recording’s timestamps](https://github.com/DhruvL08/sample-clock)

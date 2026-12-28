@@ -1,0 +1,27 @@
+{
+  "tasks": {
+    "capture": [
+      3,
+      []
+    ],
+    "clean": [
+      2,
+      [
+        "capture"
+      ]
+    ],
+    "annotate": [
+      4,
+      [
+        "capture"
+      ]
+    ],
+    "report": [
+      1,
+      [
+        "clean",
+        "annotate"
+      ]
+    ]
+  }
+}
