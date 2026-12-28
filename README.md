@@ -1,56 +1,58 @@
-<img src="assets/brain.webp" width="100%" alt="Dhruv Ladani · Waterloo Biomedical Engineering · A rotating blue cortical point cloud">
+<img src="assets/daylight.webp" width="100%" alt="Dhruv Ladani · Waterloo Biomedical Engineering · Animated pixel-art brain over a blue alpine lake">
 
 I’m happiest when a question about the brain turns into something I can build. &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/dhruv-ladani-1a1238260/) · [Portfolio ↗](https://dhruvladani.com/)
 
 <p>
-  <strong>Languages</strong>&nbsp;
-  <img align="middle" src="https://img.shields.io/badge/Python-336897?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" height="28">
-  <img align="middle" src="https://img.shields.io/badge/TypeScript-336897?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" height="28">
-  <img align="middle" src="https://img.shields.io/badge/C%2B%2B-336897?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++" height="28">
-  <img align="middle" src="https://img.shields.io/badge/JavaScript-336897?style=flat-square" alt="JavaScript" height="28">
+  <a href="https://github.com/DhruvL08?tab=repositories"><strong>Languages</strong></a>&nbsp;
+  <a href="https://github.com/DhruvL08/DhruvL08/tree/main/tools"><img align="middle" src="assets/skills/python.png" alt="Python" height="28"></a>
+  <a href="https://github.com/DhruvL08/CORTEX-X/blob/main/frontend/handsFree.tsx"><img align="middle" src="assets/skills/typescript.png" alt="TypeScript" height="28"></a>
+  <a href="https://isocpp.org/"><img align="middle" src="assets/skills/cplusplus.png" alt="C++" height="28"></a>
+  <a href="https://github.com/DhruvL08/drubXD/blob/main/cortex/dist/app.js"><img align="middle" src="assets/skills/javascript.png" alt="JavaScript" height="28"></a>
 </p>
 
 <p>
-  <strong>EEG &amp; ML</strong>&nbsp;
-  <img align="middle" src="https://img.shields.io/badge/Muse%202-634990?style=flat-square" alt="Muse 2" height="28">
-  <img align="middle" src="https://img.shields.io/badge/NumPy-634990?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" height="28">
-  <img align="middle" src="https://img.shields.io/badge/scikit--learn-634990?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn" height="28">
-  <img align="middle" src="https://img.shields.io/badge/Signal%20processing-634990?style=flat-square" alt="Signal processing" height="28">
+  <a href="https://github.com/DhruvL08/CORTEX-X"><strong>EEG &amp; ML</strong></a>&nbsp;
+  <a href="https://github.com/DhruvL08/CORTEX-X/blob/main/backend/muse.py"><img align="middle" src="assets/skills/muse.png" alt="Muse 2" height="28"></a>
+  <a href="https://github.com/DhruvL08/CORTEX-X/blob/main/backend/dsp.py"><img align="middle" src="assets/skills/numpy.png" alt="NumPy" height="28"></a>
+  <a href="https://github.com/DhruvL08/CORTEX-X/blob/main/ml/classifier.py"><img align="middle" src="assets/skills/scikitlearn.png" alt="scikit-learn" height="28"></a>
+  <a href="https://github.com/DhruvL08/spectral-scout"><img align="middle" src="assets/skills/dsp.png" alt="Signal processing" height="28"></a>
 </p>
 
 <p>
-  <strong>Imaging</strong>&nbsp;
-  <img align="middle" src="https://img.shields.io/badge/Three.js-286c73?style=flat-square&amp;logo=threedotjs&amp;logoColor=white" alt="Three.js" height="28">
-  <img align="middle" src="https://img.shields.io/badge/WebGL-286c73?style=flat-square&amp;logo=webgl&amp;logoColor=white" alt="WebGL" height="28">
-  <img align="middle" src="https://img.shields.io/badge/NIfTI-286c73?style=flat-square" alt="NIfTI" height="28">
+  <a href="https://github.com/DhruvL08/drubXD/tree/main/cortex"><strong>Imaging</strong></a>&nbsp;
+  <a href="https://github.com/DhruvL08/CORTEX-X/blob/main/frontend/brain.tsx"><img align="middle" src="assets/skills/threejs.png" alt="Three.js" height="28"></a>
+  <a href="https://github.com/DhruvL08/drubXD/blob/main/cortex/dist/app.js#L14"><img align="middle" src="assets/skills/webgl.png" alt="WebGL" height="28"></a>
+  <a href="https://github.com/DhruvL08/drubXD/blob/main/cortex/dist/nifti.js"><img align="middle" src="assets/skills/nifti.png" alt="NIfTI" height="28"></a>
 </p>
 
 <p>
-  <strong>Backend</strong>&nbsp;
-  <img align="middle" src="https://img.shields.io/badge/FastAPI-405977?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" height="28">
-  <img align="middle" src="https://img.shields.io/badge/WebSockets-405977?style=flat-square" alt="WebSockets" height="28">
-  <img align="middle" src="https://img.shields.io/badge/Node.js-405977?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" height="28">
+  <a href="https://github.com/DhruvL08/CORTEX-X/tree/main/backend"><strong>Backend</strong></a>&nbsp;
+  <a href="https://github.com/DhruvL08/CORTEX-X/blob/main/backend/server.py#L43"><img align="middle" src="assets/skills/fastapi.png" alt="FastAPI" height="28"></a>
+  <a href="https://github.com/DhruvL08/CORTEX-X/blob/main/backend/server.py#L170"><img align="middle" src="assets/skills/socket.png" alt="WebSockets" height="28"></a>
+  <a href="https://github.com/DhruvL08/drubXD/blob/main/pulse/server.mjs"><img align="middle" src="assets/skills/nodejs.png" alt="Node.js" height="28"></a>
 </p>
 
 <p>
-  <strong>Design</strong>&nbsp;
-  <img align="middle" src="https://img.shields.io/badge/FreeCAD-814a64?style=flat-square&amp;logo=freecad&amp;logoColor=white" alt="FreeCAD" height="28">
-  <img align="middle" src="https://img.shields.io/badge/Finite%20element%20analysis-814a64?style=flat-square" alt="Finite element analysis" height="28">
+  <a href="https://dhruvladani.com/cranial-implant.html"><strong>Design</strong></a>&nbsp;
+  <a href="https://dhruvladani.com/cranial-implant.mp4"><img align="middle" src="assets/skills/freecad.png" alt="FreeCAD" height="28"></a>
+  <a href="https://dhruvladani.com/cranial-implant-study.pdf"><img align="middle" src="assets/skills/fea.png" alt="Finite element analysis" height="28"></a>
 </p>
 
 ---
 
-**[CORTEX X ↗](https://github.com/DhruvL08/CORTEX-X)** &nbsp; I use a Muse 2 EEG headset to spell hands-free, narrowing the alphabet down to one letter by opening and closing my eyes.
+**[CORTEX X ↗](https://github.com/DhruvL08/CORTEX-X)** &nbsp; I use a Muse 2 headset to spell hands-free. The keyboard uses EEG to tell when my eyes are open or closed, narrowing the alphabet down to one letter at a time.
 
-<a href="https://dhruvladani.com/cortex-x-demo.html"><img src="assets/spell.webp" width="100%" alt="CORTEX X narrows groups of letters until D is typed"></a>
+<a href="https://dhruvladani.com/cortex-x-spelling.mp4"><img src="assets/spell.webp" width="100%" alt="Watch CORTEX X narrow the alphabet down to the letter D"></a>
+
+[Watch the original spelling demo ↗](https://dhruvladani.com/cortex-x-spelling.mp4) · 45 seconds
 
 ---
 
 **[Pulse ↗](https://github.com/DhruvL08/drubXD/tree/main/pulse)** &nbsp; Describe your symptoms in your own words and get an AI-generated summary of possible causes and next steps.
 
-<a href="https://dhruvladani.com/pulse-demo.html"><img src="assets/pulse.webp" width="100%" alt="Pulse turns a symptom check-in into an assessment with suggested next steps"></a>
+<a href="https://dhruvladani.com/pulse-demo.mp4"><img src="assets/pulse.webp" width="100%" alt="Watch a symptom check-in from the first question to the Pulse summary"></a>
 
-[Watch the full demo ↗](https://dhruvladani.com/pulse-demo.html) · Pulse is an educational prototype and can make mistakes.
+[Watch the original Pulse demo ↗](https://dhruvladani.com/pulse-demo.mp4) · 1 min 16 sec · Educational prototype
 
 ---
 
