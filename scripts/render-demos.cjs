@@ -9,6 +9,10 @@ const pages = { spelling: '/cortex-x-demo#spelling', checkin: '/pulse-demo' };
 const manifest = require('../assets/demo-sources.json');
 const limit = 100 * 1024 * 1024;
 
+const filter = 'fps=12,scale=1280:-2:flags=lanczos,unsharp=5:5:0.35:3:3:0';
+const quality = '84';
+const preset = createHash('sha256').update(filter + ':' + quality).digest('hex').slice(0,12);
+
 async function source(browser, key) {
   const page = await browser.newPage({ serviceWorkers: 'block' });
   try {
@@ -48,20 +52,20 @@ async function update(browser, key, out) {
   const data = Buffer.concat(parts);
   const sha256 = createHash('sha256').update(data).digest('hex');
   const old = manifest[key];
-  if (old.sha256 === sha256 && old.url === url && fs.existsSync('assets/'+key+'.webp')) {
+  if (old.preset === preset && old.sha256 === sha256 && old.url === url && fs.existsSync('assets/'+key+'.webp')) {
     console.log(key + ' unchanged');
     return;
   }
   const src = join(process.env.RUNNER_TEMP, key+'.mp4');
   const dst = join(out, key+'.webp');
   fs.writeFileSync(src, data);
-  const opts = { timeout: 180000, stdio: 'inherit' };
+  const opts = { timeout: 260000, stdio: 'inherit' };
   execFileSync('ffmpeg', ['-y','-v','error','-xerror','-protocol_whitelist','file',
-    '-f','mov','-i',src,'-an','-vf','fps=5,scale=896:-2:flags=lanczos',
-    '-c:v','libwebp_anim','-quality','74','-loop','0',dst],opts);
+    '-f','mov','-i',src,'-an','-vf',filter,
+    '-c:v','libwebp_anim','-quality',quality,'-loop','0',dst],opts);
   const length = fs.statSync(dst).size;
   if (length < 512 || length > 20*1024*1024) throw Error('Invalid preview size');
-  fs.writeFileSync(join(out,key+'.json'),JSON.stringify({url,sha256}));
+  fs.writeFileSync(join(out,key+'.json'),JSON.stringify({url,sha256,preset}));
   console.log(key + ' refreshed');
 }
 
