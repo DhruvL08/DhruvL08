@@ -1,39 +1,57 @@
-<img src="skyline.png" width="100%" alt="Dhruv Ladani · Waterloo Biomedical Engineering">
+<img src="assets/brain.webp" width="100%" alt="Dhruv Ladani · Waterloo Biomedical Engineering · A rotating blue cortical point cloud">
 
-I started by making a dinosaur jump when I blinked. Now I’m using EEG to steer a rover.
+I’m happiest when a question about the brain turns into something I can build. &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/dhruv-ladani-1a1238260/) · [Portfolio ↗](https://dhruvladani.com/)
 
-[Portfolio ↗](https://dhruvladani.com/) · [LinkedIn ↗](https://www.linkedin.com/in/dhruv-ladani-1a1238260/) · [How I built the blink controller ↗](https://medium.com/@dhruvl/playing-the-dinosaur-game-using-mind-control-6267dbf45528)
+<p>
+  <strong>Languages</strong>&nbsp;
+  <img align="middle" src="https://img.shields.io/badge/Python-336897?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" height="28">
+  <img align="middle" src="https://img.shields.io/badge/TypeScript-336897?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" height="28">
+  <img align="middle" src="https://img.shields.io/badge/C%2B%2B-336897?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++" height="28">
+  <img align="middle" src="https://img.shields.io/badge/JavaScript-336897?style=flat-square" alt="JavaScript" height="28">
+</p>
 
-**Languages**  ![Python](https://img.shields.io/badge/Python-336897?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-336897?style=flat-square&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-336897?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-336897?style=flat-square)
+<p>
+  <strong>EEG &amp; ML</strong>&nbsp;
+  <img align="middle" src="https://img.shields.io/badge/Muse%202-634990?style=flat-square" alt="Muse 2" height="28">
+  <img align="middle" src="https://img.shields.io/badge/NumPy-634990?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" height="28">
+  <img align="middle" src="https://img.shields.io/badge/scikit--learn-634990?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn" height="28">
+  <img align="middle" src="https://img.shields.io/badge/Signal%20processing-634990?style=flat-square" alt="Signal processing" height="28">
+</p>
 
-**EEG & ML**  ![Muse 2](https://img.shields.io/badge/Muse%202-634990?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-634990?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-634990?style=flat-square&logo=scikitlearn&logoColor=white) ![Signal processing](https://img.shields.io/badge/Signal%20processing-634990?style=flat-square)
+<p>
+  <strong>Imaging</strong>&nbsp;
+  <img align="middle" src="https://img.shields.io/badge/Three.js-286c73?style=flat-square&amp;logo=threedotjs&amp;logoColor=white" alt="Three.js" height="28">
+  <img align="middle" src="https://img.shields.io/badge/WebGL-286c73?style=flat-square&amp;logo=webgl&amp;logoColor=white" alt="WebGL" height="28">
+  <img align="middle" src="https://img.shields.io/badge/NIfTI-286c73?style=flat-square" alt="NIfTI" height="28">
+</p>
 
-**Imaging**  ![Three.js](https://img.shields.io/badge/Three.js-286c73?style=flat-square&logo=threedotjs&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-286c73?style=flat-square&logo=webgl&logoColor=white) ![NIfTI](https://img.shields.io/badge/NIfTI-286c73?style=flat-square)
+<p>
+  <strong>Backend</strong>&nbsp;
+  <img align="middle" src="https://img.shields.io/badge/FastAPI-405977?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" height="28">
+  <img align="middle" src="https://img.shields.io/badge/WebSockets-405977?style=flat-square" alt="WebSockets" height="28">
+  <img align="middle" src="https://img.shields.io/badge/Node.js-405977?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" height="28">
+</p>
 
-**Backend**  ![FastAPI](https://img.shields.io/badge/FastAPI-405977?style=flat-square&logo=fastapi&logoColor=white) ![WebSockets](https://img.shields.io/badge/WebSockets-405977?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-405977?style=flat-square&logo=nodedotjs&logoColor=white)
-
-**Design**  ![FreeCAD](https://img.shields.io/badge/FreeCAD-814a64?style=flat-square&logo=freecad&logoColor=white) ![Finite element analysis](https://img.shields.io/badge/Finite%20element%20analysis-814a64?style=flat-square)
+<p>
+  <strong>Design</strong>&nbsp;
+  <img align="middle" src="https://img.shields.io/badge/FreeCAD-814a64?style=flat-square&amp;logo=freecad&amp;logoColor=white" alt="FreeCAD" height="28">
+  <img align="middle" src="https://img.shields.io/badge/Finite%20element%20analysis-814a64?style=flat-square" alt="Finite element analysis" height="28">
+</p>
 
 ---
 
-### [CORTEX X ↗](https://github.com/DhruvL08/CORTEX-X) · Hands-free control
+**[CORTEX X ↗](https://github.com/DhruvL08/CORTEX-X)** &nbsp; I use a Muse 2 EEG headset to spell hands-free, narrowing the alphabet down to one letter by opening and closing my eyes.
 
-I trained a classifier to tell when my eyes are open or closed using four channels of Muse 2 EEG. Every five seconds, the winning prediction tells the virtual rover to move forward or turn left. A tie keeps it still.
-
-[![A virtual rover turns and follows a path using EEG commands](rover.gif)](https://dhruvladani.com/cortex-x-demo.html)
-
-[Watch calibration, spelling and driving ↗](https://dhruvladani.com/cortex-x-demo.html) · [Run the simulation](https://github.com/DhruvL08/CORTEX-X#readme)
+<a href="https://dhruvladani.com/cortex-x-demo.html"><img src="assets/spell.webp" width="100%" alt="CORTEX X narrows groups of letters until D is typed"></a>
 
 ---
 
-### [Cortex ↗](https://github.com/DhruvL08/drubXD/tree/main/cortex) · Inside an MRI scan
+**[Pulse ↗](https://github.com/DhruvL08/drubXD/tree/main/pulse)** &nbsp; Describe your symptoms in your own words and get an AI-generated summary of possible causes and next steps.
 
-Rotate a 3D model to find a brain region, then scroll through an MRI volume one slice at a time. The viewer opens NIfTI files locally in your browser.
+<a href="https://dhruvladani.com/pulse-demo.html"><img src="assets/pulse.webp" width="100%" alt="Pulse turns a symptom check-in into an assessment with suggested next steps"></a>
 
-[![A rotating cortical surface and MRI slice viewer](mri.gif)](https://dhruvladani.com/cortex-demo.html)
-
-[Watch the walkthrough ↗](https://dhruvladani.com/cortex-demo.html) · [Run locally](https://github.com/DhruvL08/drubXD#cortex)
+[Watch the full demo ↗](https://dhruvladani.com/pulse-demo.html) · Pulse is an educational prototype and can make mistakes.
 
 ---
 
-[Explore 15 Python tools ↗](https://github.com/DhruvL08/DhruvL08/tree/main/tools) · [Check a triangle mesh](https://github.com/DhruvL08/mesh-sentry) · [Audit an EEG recording’s timestamps](https://github.com/DhruvL08/sample-clock)
+**[Engineering tools ↗](https://github.com/DhruvL08/DhruvL08/tree/main/tools)** &nbsp; 15 Python tools for signal processing, medical imaging, mechanics and machine learning.
