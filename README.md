@@ -40,19 +40,19 @@ I’m happiest when a question about the brain turns into something I can build.
 
 ---
 
-**[CORTEX X ↗](https://github.com/DhruvL08/CORTEX-X)** &nbsp; I use a Muse 2 headset to spell hands-free. The keyboard uses EEG to tell when my eyes are open or closed, narrowing the alphabet down to one letter at a time.
+**[CORTEX X ↗](https://github.com/DhruvL08/CORTEX-X)** &nbsp; I keep my eyes open to move between groups of letters and close them to select a group. Watch the EEG predictions and the keyboard side by side.
 
-<a href="https://dhruvladani.com/cortex-x-spelling.mp4"><img src="assets/spell.webp" width="100%" alt="Watch CORTEX X narrow the alphabet down to the letter D"></a>
+<a href="https://dhruvladani.com/cortex-x-spelling.mp4"><img src="assets/spelling.webp?v=c7d8817856ae" width="100%" alt="Full hands-free spelling session with headset camera, EEG predictions and keyboard"></a>
 
-[Watch the original spelling demo ↗](https://dhruvladani.com/cortex-x-spelling.mp4) · 45 seconds
+[Original spelling video ↗](https://dhruvladani.com/cortex-x-spelling.mp4) · [All three demos](https://dhruvladani.com/cortex-x-demo#spelling)
 
 ---
 
 **[Pulse ↗](https://github.com/DhruvL08/drubXD/tree/main/pulse)** &nbsp; Describe your symptoms in your own words and get an AI-generated summary of possible causes and next steps.
 
-<a href="https://dhruvladani.com/pulse-demo.mp4"><img src="assets/pulse.webp" width="100%" alt="Watch a symptom check-in from the first question to the Pulse summary"></a>
+<a href="https://dhruvladani.com/pulse-demo.mp4?v=recording-20260930"><img src="assets/checkin.webp?v=22bf6545bca1" width="100%" alt="Full Pulse walkthrough from symptom entry to the generated summary"></a>
 
-[Watch the original Pulse demo ↗](https://dhruvladani.com/pulse-demo.mp4) · 1 min 16 sec · Educational prototype
+[Original Pulse video ↗](https://dhruvladani.com/pulse-demo.mp4?v=recording-20260930) · [Website player](https://dhruvladani.com/pulse-demo) · Educational prototype
 
 ---
 
