@@ -1,10 +1,14 @@
 {
   "spelling": {
     "url": "https://dhruvladani.com/cortex-x-spelling.mp4",
-    "sha256": "c7d8817856ae7607dbd78ae01e9fdccd946aa4e7b4adac714fba4b112657cc8b"
+    "sha256": "c7d8817856ae7607dbd78ae01e9fdccd946aa4e7b4adac714fba4b112657cc8b",
+    "preset": "ce84c6c8380e",
+    "preview": "b646817865dd"
   },
   "checkin": {
     "url": "https://dhruvladani.com/pulse-demo.mp4?v=recording-20260930",
-    "sha256": "22bf6545bca191c48c0b157c7afca16f7918f76af90d81169d63f292b72b8fe5"
+    "sha256": "22bf6545bca191c48c0b157c7afca16f7918f76af90d81169d63f292b72b8fe5",
+    "preset": "ce84c6c8380e",
+    "preview": "0af7cefce18b"
   }
 }

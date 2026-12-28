@@ -42,7 +42,7 @@ I’m happiest when a question about the brain turns into something I can build.
 
 **[CORTEX X ↗](https://github.com/DhruvL08/CORTEX-X)** &nbsp; I keep my eyes open to move between groups of letters and close them to select a group. Watch the EEG predictions and the keyboard side by side.
 
-<a href="https://dhruvladani.com/cortex-x-spelling.mp4"><img src="assets/spelling.webp?v=c7d8817856ae" width="100%" alt="Full hands-free spelling session with headset camera, EEG predictions and keyboard"></a>
+<a href="https://dhruvladani.com/cortex-x-spelling.mp4"><img src="assets/spelling.webp?v=b646817865dd" width="100%" alt="Full hands-free spelling session with headset camera, EEG predictions and keyboard"></a>
 
 [Original spelling video ↗](https://dhruvladani.com/cortex-x-spelling.mp4) · [All three demos](https://dhruvladani.com/cortex-x-demo#spelling)
 
@@ -50,7 +50,7 @@ I’m happiest when a question about the brain turns into something I can build.
 
 **[Pulse ↗](https://github.com/DhruvL08/drubXD/tree/main/pulse)** &nbsp; Describe your symptoms in your own words and get an AI-generated summary of possible causes and next steps.
 
-<a href="https://dhruvladani.com/pulse-demo.mp4?v=recording-20260930"><img src="assets/checkin.webp?v=22bf6545bca1" width="100%" alt="Full Pulse walkthrough from symptom entry to the generated summary"></a>
+<a href="https://dhruvladani.com/pulse-demo.mp4?v=recording-20260930"><img src="assets/checkin.webp?v=0af7cefce18b" width="100%" alt="Full Pulse walkthrough from symptom entry to the generated summary"></a>
 
 [Original Pulse video ↗](https://dhruvladani.com/pulse-demo.mp4?v=recording-20260930) · [Website player](https://dhruvladani.com/pulse-demo) · Educational prototype
 
