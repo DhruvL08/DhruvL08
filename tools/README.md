@@ -13,7 +13,7 @@ Each project runs with Python 3.10+ and the standard library. Open a project for
 - [mask-atlas](https://github.com/DhruvL08/mask-atlas) — Measure connected regions in binary image masks.
 - [slice-compass](https://github.com/DhruvL08/slice-compass) — Map voxel coordinates into world space and back.
 - [mesh-sentry](https://github.com/DhruvL08/mesh-sentry) — Check triangle meshes for holes and inconsistent winding.
-- [beam-trace](https://github.com/DhruvL08/beam-trace) — Plot deflection along a cantilever under multiple point loads.
+- [beam-trace](https://github.com/DhruvL08/beam-trace) — Calculate deflection along a cantilever under multiple point loads.
 - [reach-plane](https://github.com/DhruvL08/reach-plane) — Solve both elbow configurations of a planar two-link arm.
 
 ## Machine learning and statistics
